@@ -2,8 +2,8 @@
 
 ## 接口
 
-### IOnQuadtreeCollisionEnter
-实现接口中的 OnQuadtreeCollisionEnter(QuadtreeCollider collider) 方法，当有碰撞器进入该碰撞器碰撞范围时该方法将被调用
+### [IOnQuadtreeCollisionEnter](IOnQuadtreeCollisionEnter)
+本接口提供对碰撞进入事件的相应
 
 ### IOnQuadtreeCollisionStay
 实现接口中的 OnQuadtreeCollisionStay(QuadtreeCollider collider) 方法，当有碰撞器停留在该碰撞器碰撞范围内时该方法将被调用
