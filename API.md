@@ -1,20 +1,17 @@
-# namespace MtC.Tools.Quadtree
-> # namespace MtC.Tools.Quadtree
-> > ## IOnQuadtreeCollisionEnter
-> > > ### OnQuadtreeCollisionEnter
-> > > 实现此方法，当有碰撞器进入该碰撞器碰撞范围内时该方法将被调用
-> > ## IOnQuadtreeCollisionStay
-> > > ### OnQuadtreeCollisionStay
-> > > 实现此方法，当有碰撞器停留在该碰撞器碰撞范围内时该方法将被调用
-> > ## IOnQuadtreeCollisionExit
-> > > ### OnQuadtreeCollisionExit
-> > > 实现此方法，当有碰撞器离开该碰撞器碰撞范围内时该方法将被调用
+# 本系统所有内容均属于命名空间 MtC.Tools.Quadtree
+
+## 接口
+
+### IOnQuadtreeCollisionEnter
+本接口提供了对碰撞器进入检测范围的事件的接收功能。
+
+### IOnQuadtreeCollisionStay
+本接口提供了对碰撞器停留在检测范围内的事件的接收功能。
+
+### IOnQuadtreeCollisionExit
+本接口提供了对碰撞器离开检测范围的事件的接收功能。
 
 ## 类
 
 ### QuadtreeCollider
-
-#### IsCollitionToCollider
-public bool IsCollitionToCollider(QuadtreeCollider collider)
-如果这个碰撞器与指定碰撞器发生碰撞，返回true，否则返回false
-***
+本类提供了一些与碰撞检测相关的功能。
