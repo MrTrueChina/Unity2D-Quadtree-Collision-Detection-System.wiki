@@ -2,7 +2,7 @@
 
 ## 接口
 
-### IOnQuadtreeCollisionEnter
+### [IOnQuadtreeCollisionEnter](https://github.com/MrTrueChina/Unity2D-Quadtree-Collision-Detection-System/wiki/IOnQuadtreeCollisionEnter)
 本接口提供了对碰撞器进入检测范围的事件的接收功能。
 
 ### IOnQuadtreeCollisionStay
