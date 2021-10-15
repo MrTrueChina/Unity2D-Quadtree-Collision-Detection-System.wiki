@@ -12,3 +12,5 @@
 2.取消勾选 Auto Subscribe  
 3.在需要进行检测的物体的碰撞器组件上勾选 IsDetector  
 4.根据逻辑在需要的位置使用碰撞器的[订阅和取消订阅方法](https://github.com/MrTrueChina/Unity2D-Quadtree-Collision-Detection-System/wiki/QuadtreeCollider)来订阅和取消订阅碰撞器组件的三个事件中的一个或多个  
+
+**建议**：虽然手动订阅并不需要像自动订阅一样实现[接收事件的接口](https://github.com/MrTrueChina/Unity2D-Quadtree-Collision-Detection-System/wiki/API#%E6%8E%A5%E5%8F%A3)，但依然建议实现这些接口以保证代码一致性。
