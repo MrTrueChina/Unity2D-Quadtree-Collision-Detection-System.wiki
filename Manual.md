@@ -16,4 +16,4 @@
 **建议**：虽然手动订阅并不需要像自动订阅一样实现[接收事件的接口](https://github.com/MrTrueChina/Unity2D-Quadtree-Collision-Detection-System/wiki/API#%E6%8E%A5%E5%8F%A3)，但依然建议实现这些接口以保证代码一致性。
 
 ## 修改配置
-通过 Tools -> Quadtree -> Quadtree Config 的配置窗口可以根据需要调整四叉树参数进行优化。
+通过 Tools -> Quadtree -> Quadtree Config 配置窗口可以根据需要调整四叉树参数进行优化。
