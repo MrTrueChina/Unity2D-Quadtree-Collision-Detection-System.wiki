@@ -16,5 +16,5 @@
 ## public void SubscribeCollisionExit([IOnQuadtreeCollisionExit](https://github.com/MrTrueChina/Unity2D-Quadtree-Collision-Detection-System/wiki/IOnQuadtreeCollisionExit) subscriber);
 订阅这个碰撞器的碰撞器离开事件
 
-## public void CancelSubscribeCollisionExit(IOnQuadtreeCollisionExit](https://github.com/MrTrueChina/Unity2D-Quadtree-Collision-Detection-System/wiki/IOnQuadtreeCollisionExit) subscriber);
+## public void CancelSubscribeCollisionExit([IOnQuadtreeCollisionExit](https://github.com/MrTrueChina/Unity2D-Quadtree-Collision-Detection-System/wiki/IOnQuadtreeCollisionExit) subscriber);
 取消订阅这个碰撞器的碰撞器离开事件
